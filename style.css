@@ -1,0 +1,23 @@
+/* Make the page background light gray */
+body {
+  background-color: #f3f4f6; /* Tailwind gray-100 equivalent */
+  font-family: Arial, sans-serif;
+}
+
+/* Blog cards hover effect */
+#blog-list > div:hover {
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
+
+/* Form input focus effect */
+form input:focus,
+form textarea:focus {
+  outline: 2px solid #3b82f6; /* Tailwind blue-500 */
+}
+
+/* Blog images rounded corners */
+#blog-list img {
+  border-radius: 0.5rem; /* rounded */
+}

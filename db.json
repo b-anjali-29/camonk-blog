@@ -1,0 +1,52 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Future of Fintech",
+      "category": ["FINANCE", "TECH"],
+      "description": "Exploring how AI and blockchain are reshaping financial services",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "content": "Full blog content goes here..."
+    },
+    {
+      "id": 2,
+      "title": "Healthy Eating Tips",
+      "category": ["HEALTH", "FOOD"],
+      "description": "Learn how to eat healthy every day",
+      "coverImage": "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg",
+      "content": "Full blog content goes here..."
+    },
+    {
+      "id": 3,
+      "title": "Top Travel Destinations 2026",
+      "category": ["TRAVEL", "LIFESTYLE"],
+      "description": "Discover the best places to visit this year",
+      "coverImage": "https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg",
+      "content": "Full blog content goes here..."
+    },
+    {
+      "id": 4,
+      "title": "Fitness at Home",
+      "category": ["HEALTH", "FITNESS"],
+      "description": "How to stay fit without going to the gym",
+      "coverImage": "https://images.pexels.com/photos/2294361/pexels-photo-2294361.jpeg",
+      "content": "Full blog content goes here..."
+    },
+    {
+      "id": 5,
+      "title": "Introduction to AI",
+      "category": ["TECH", "EDUCATION"],
+      "description": "Understanding the basics of Artificial Intelligence",
+      "coverImage": "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg",
+      "content": "Full blog content goes here..."
+    },
+    {
+      "id": 6,
+      "title": "Gardening Tips for Beginners",
+      "category": ["LIFESTYLE", "HOBBY"],
+      "description": "Start your garden at home with easy steps",
+      "coverImage": "https://images.pexels.com/photos/1051074/pexels-photo-1051074.jpeg",
+      "content": "Full blog content goes here..."
+    }
+  ]
+}
